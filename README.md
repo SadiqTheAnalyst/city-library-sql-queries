@@ -35,5 +35,3 @@ Open MySQL Workbench, run `city_library_seed.sql`, then run the queries in `city
 ## Author
 
 Abdulrahim
-LinkedIn: [your LinkedIn link]
-Portfolio: [your portfolio link]
